@@ -1,0 +1,20 @@
+{
+  "drops": [
+    {
+      "id": "fest-2027-volcano-stout",
+      "beerId": "drop-volcano-stout-2027",
+      "title": "Festival Legendary: Volcano Stout",
+      "description": "Brewed only for this festival. Catch it before the taps run dry.",
+      "place": "Festival name, San José, Costa Rica",
+      "startsAt": "2027-03-01T00:00:00-06:00",
+      "endsAt": "2027-03-03T23:59:00-06:00",
+      "beer": {
+        "name": "Volcano Stout",
+        "brewery": "Example Brewery",
+        "country": "CR",
+        "style": "Stout",
+        "rarity": "legendary"
+      }
+    }
+  ]
+}
