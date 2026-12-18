@@ -1,0 +1,10 @@
+{
+  "hunts": [
+    {
+      "weekOf": "2027-03-01",
+      "title": "Festival Week",
+      "blurb": "Catch any Costa Rican craft beer at the festival.",
+      "criteria": { "kind": "country", "countries": ["CR"] }
+    }
+  ]
+}
